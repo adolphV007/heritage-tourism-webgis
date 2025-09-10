@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background-color: #f9f5e7;
+}
+
+#title-banner {
+    background-color: #8b5e3c;
+    color: #fff8dc;
+    text-align: center;
+    padding: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+    border-bottom: 3px solid #5a3e2b;
+}
+
+#dashboard {
+    padding: 10px;
+    background-color: #f5f5f5;
+}
+
+#map {
+    width: 100%;
+    height: calc(100vh - 120px);
+}
+
+button.navigate-btn {
+    background-color: #8b5e3c;
+    color: #fff8dc;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+button.navigate-btn:hover {
+    background-color: #5a3e2b;
+}

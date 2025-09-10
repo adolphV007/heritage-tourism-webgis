@@ -1,0 +1,51 @@
+[
+    {
+        "name": "Colosseum",
+        "lat": 41.8902,
+        "lng": 12.4922,
+        "image": "images/colosseum.jpg",
+        "history": "The Colosseum is an ancient amphitheater built during the Roman Empire, around 70–80 AD."
+    },
+    {
+        "name": "Pantheon",
+        "lat": 41.8986,
+        "lng": 12.4769,
+        "image": "images/pantheon.jpg",
+        "history": "The Pantheon is a former Roman temple and now a church, famous for its large dome."
+    },
+    {
+        "name": "Roman Forum",
+        "lat": 41.8925,
+        "lng": 12.4853,
+        "image": "images/roman_forum.jpg",
+        "history": "The Roman Forum is a rectangular forum surrounded by ruins of important ancient government buildings."
+    },
+    {
+        "name": "Palatine Hill",
+        "lat": 41.8885,
+        "lng": 12.4860,
+        "image": "images/palatine_hill.jpg",
+        "history": "Palatine Hill is the centermost of the Seven Hills of Rome, rich in ancient ruins."
+    },
+    {
+        "name": "Trevi Fountain",
+        "lat": 41.9009,
+        "lng": 12.4833,
+        "image": "images/trevi_fountain.jpg",
+        "history": "The Trevi Fountain is a world-famous baroque fountain completed in 1762."
+    },
+    {
+        "name": "Piazza Navona",
+        "lat": 41.8992,
+        "lng": 12.4731,
+        "image": "images/piazza_navona.jpg",
+        "history": "Piazza Navona is a public space in Rome built on the site of the Stadium of Domitian."
+    },
+    {
+        "name": "Spanish Steps",
+        "lat": 41.9059,
+        "lng": 12.4823,
+        "image": "images/spanish_steps.jpg",
+        "history": "The Spanish Steps connect the Piazza di Spagna and the Trinità dei Monti church."
+    }
+]
